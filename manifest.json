@@ -23,9 +23,9 @@
     { "name": "Today's Plan", "short_name": "Today", "url": "./#/today", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
   ],
   "screenshots": [
-    { "src": "screenshots/home.png", "sizes": "1080x1920", "type": "image/png", "form_factor": "narrow", "label": "Home" },
-    { "src": "screenshots/course.png", "sizes": "1080x1920", "type": "image/png", "form_factor": "narrow", "label": "Structured course A1–C2" },
-    { "src": "screenshots/flashcards.png", "sizes": "1080x1920", "type": "image/png", "form_factor": "narrow", "label": "Flashcards with audio" },
+    { "src": "screenshots/home.png", "sizes": "1080x2160", "type": "image/png", "form_factor": "narrow", "label": "Home" },
+    { "src": "screenshots/course.png", "sizes": "1080x2160", "type": "image/png", "form_factor": "narrow", "label": "Structured course A1–C2" },
+    { "src": "screenshots/flashcards.png", "sizes": "1080x2160", "type": "image/png", "form_factor": "narrow", "label": "Flashcards with audio" },
     { "src": "screenshots/desktop.png", "sizes": "1920x1080", "type": "image/png", "form_factor": "wide", "label": "GermanBoost on desktop" }
   ]
 }
