@@ -12,10 +12,12 @@ COPY nginx.conf /etc/nginx/conf.d/default.conf
 # Serve only the site files (no .git, Dockerfile, README, etc.)
 WORKDIR /usr/share/nginx/html
 RUN rm -rf ./*
-COPY index.html manifest.json sw.js robots.txt sitemap.xml og-image.png ./
+COPY index.html manifest.json sw.js robots.txt sitemap.xml og-image.png ads.txt privacy.html ./
 COPY css ./css
 COPY js ./js
 COPY icons ./icons
+COPY screenshots ./screenshots
+COPY .well-known ./.well-known
 
 EXPOSE 80
 

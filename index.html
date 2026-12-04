@@ -84,7 +84,7 @@
   <link rel="stylesheet" href="css/styles.css" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🇩🇪</text></svg>" />
   <link rel="manifest" href="manifest.json" />
-  <link rel="apple-touch-icon" href="icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="icons/maskable-512.png" />
   <meta name="theme-color" content="#d21f2b" />
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -102,6 +102,7 @@
         <input id="globalSearch" type="search" placeholder="Search words…" autocomplete="off" />
         <div id="searchResults" class="search-results" hidden></div>
       </div>
+      <button id="installBtn" class="install-btn" type="button" hidden title="Install GermanBoost as an app">⬇ Install app</button>
       <button id="themeToggle" class="icon-btn" aria-label="Toggle dark mode" title="Toggle theme">🌙</button>
     </div>
   </header>
@@ -152,6 +153,7 @@
   <footer class="footer">
     <span>Built for learning German · works fully offline · pronunciation via your browser</span>
     <button type="button" id="cookieSettings" class="link-btn">Cookie settings</button>
+    <a href="privacy.html" class="link-btn">Privacy</a>
   </footer>
 
   <div id="consentBanner" class="consent" role="dialog" aria-label="Cookie consent" aria-live="polite" hidden>
@@ -178,6 +180,33 @@
         navigator.serviceWorker.register("sw.js").catch(function () {});
       });
     }
+    // "Install app" button: shown only when the browser offers installation, and
+    // never inside the installed PWA or the Android app (TWA).
+    (function () {
+      var btn = document.getElementById("installBtn");
+      var standalone = window.matchMedia("(display-mode: standalone)").matches ||
+        navigator.standalone === true || document.referrer.indexOf("android-app://") === 0;
+      if (standalone) { document.documentElement.classList.add("is-app"); return; }
+      var deferred = null;
+      window.addEventListener("beforeinstallprompt", function (e) {
+        e.preventDefault();
+        deferred = e;
+        btn.hidden = false;
+      });
+      btn.addEventListener("click", function () {
+        if (!deferred) return;
+        deferred.prompt();
+        deferred.userChoice.then(function (r) {
+          if (typeof gtag === "function") gtag("event", "pwa_install_prompt", { outcome: r.outcome });
+          deferred = null;
+          btn.hidden = true;
+        });
+      });
+      window.addEventListener("appinstalled", function () {
+        btn.hidden = true;
+        if (typeof gtag === "function") gtag("event", "pwa_installed");
+      });
+    })();
   </script>
   <script>
     // Cookie consent banner, wired to Google Consent Mode v2.

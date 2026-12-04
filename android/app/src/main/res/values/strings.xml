@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="appName">GermanBoost — Learn German</string>
+    <string name="launcherName">GermanBoost</string>
+    <string name="assetStatements" translatable="false">
+        [{ \"relation\": [\"delegate_permission/common.handle_all_urls\"],
+           \"target\": { \"namespace\": \"web\", \"site\": \"https://germanboost.xyz\" } }]
+    </string>
+    <string name="shortcutCourse">Course</string>
+    <string name="shortcutCourseLong">Continue the Course</string>
+    <string name="shortcutReview">Review</string>
+    <string name="shortcutReviewLong">Review due cards</string>
+    <string name="shortcutToday">Today</string>
+    <string name="shortcutTodayLong">Today\'s Plan</string>
+</resources>
