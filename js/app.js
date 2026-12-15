@@ -274,6 +274,11 @@
           </div>
         </div>
 
+        <a class="nudge nudge-kids web-only" href="https://math.germanboost.xyz/" target="_blank" rel="noopener">
+          <span>🧮 <strong>New:</strong> a free maths game for kids (ages 6–17), at their own level.</span>
+          <span class="nudge-cta">Play ↗</span>
+        </a>
+
         <div class="stat-row">
           <div class="stat"><div class="n">${SRS.dueList().length}</div><div class="l">cards due now</div></div>
           <div class="stat"><div class="n">${Progress.learnedCount()}</div><div class="l">words learned</div></div>

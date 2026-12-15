@@ -313,6 +313,7 @@ table.g-table th, table.data-table th { background: var(--surface-2); font-weigh
 a.nudge:hover { border-color: var(--primary); }
 .nudge-cta { color: var(--primary); font-weight: 700; white-space: nowrap; }
 .nudge-done { justify-content: flex-start; color: var(--muted); }
+.nudge.nudge-kids { margin: -10px 0 22px; }
 
 .srs-card { text-align: center; }
 .srs-hint { color: var(--muted); font-size: .85rem; }
