@@ -268,7 +268,10 @@
         <div class="hero">
           <h1>Willkommen! 👋</h1>
           <p>Learn German from scratch — the alphabet, real vocabulary, grammar that finally makes sense, and practice that sticks. Everything in one place, free, and it works offline.</p>
-          <a class="btn" href="#/course">🎓 Start the Course →</a>
+          <div class="hero-actions">
+            <a class="btn" href="#/course">🎓 Start the Course →</a>
+            <a class="btn btn-ghost android-dl" href="/download/germanboost.apk" download>🤖 Get the Android app</a>
+          </div>
         </div>
 
         <div class="stat-row">

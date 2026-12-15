@@ -1,5 +1,5 @@
 /* GermanBoost service worker — offline caching */
-const CACHE = "germanboost-v7";
+const CACHE = "germanboost-v8";
 const SHELL = "./";
 const ASSETS = [
   SHELL,
