@@ -16,3 +16,8 @@
 /.well-known/assetlinks.json
   Content-Type: application/json
   Access-Control-Allow-Origin: *
+
+/download/germanboost.apk
+  Content-Type: application/vnd.android.package-archive
+  Content-Disposition: attachment; filename="germanboost.apk"
+  Cache-Control: no-cache
